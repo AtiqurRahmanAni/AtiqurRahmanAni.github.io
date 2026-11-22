@@ -15,15 +15,6 @@ const Home = () => {
           >
             filerskeepers.
           </a>{" "}
-          {/* Currently, I am working as a Part-Time Lecturer at the Department of
-          CSE,{" "}
-          <a
-            href="https://new.seu.edu.bd"
-            className="text-[#52adc8] font-semibold"
-            target="_blank"
-          >
-            Southeast University
-          </a> */}
           I graduated from{" "}
           <a
             href="https://www.aust.edu"
@@ -87,4 +78,3 @@ const Home = () => {
 };
 
 export default Home;
-

@@ -91,6 +91,14 @@ export const experienceItems = [
     organizationLogo: fklogo,
   },
   {
+    position: "Software Engineer (Part-time)",
+    department: "Tech Team",
+    organization: "Pioneer Alpha Ltd.",
+    organizationSite: "https://pioneeralpha.com/",
+    duration: "Duration: May 2023 - Present",
+    organizationLogo: pioneerLogo,
+  },
+  {
     position: "Part-Time Lecturer",
     department: "Department of Computer Science and Engineering",
     organization: "Ahsanullah University of Science and Technology",
@@ -105,14 +113,6 @@ export const experienceItems = [
     organizationSite: "https://new.seu.edu.bd",
     duration: "Duration: August 2024 - February 2025",
     organizationLogo: seuLogo,
-  },
-  {
-    position: "Former Junior Software Engineer",
-    department: "Tech Team",
-    organization: "Pioneer Alpha Ltd.",
-    organizationSite: "https://pioneeralpha.com/",
-    duration: "Duration: May 2023 - Dec 2023",
-    organizationLogo: pioneerLogo,
   },
 ];
 
@@ -307,6 +307,22 @@ export const projectItems = [
 ];
 
 export const publicationItems = [
+  {
+    year: 2026,
+    publications: [
+      {
+        paperTitle:
+          "Learning To Focus: Anatomy-Guided Attention Regularization for Medical Image Classification",
+        authors:
+          "Tonmoy Hossain, Atiqur Rahman, Farhana Hossain Swarnali, Miaomiao Zhang",
+        conference: "ShapeMI MICCAI 2026",
+        extra: null,
+        paperLink: "https://openreview.net/pdf?id=7KRHBoHGIP",
+        abstract:
+          "Medical image classification models are ideally expected to identify diagnostically relevant regions while making predictions, yet standard classification losses rarely provide spatial guidance. Explicit supervision via anatomical shape information, such as segmentation masks of task-relevant anatomy, has been shown to guide the network toward regions relevant to the target prediction. However, obtaining such masks incurs substantial manual annotation effort and computational overhead. With the advent of segmentation foundation models that exhibit strong localization of anatomical structures across diverse imaging modalities, we leverage this capability to extract anatomical shape priors without the burden of training a dedicated segmentation model. In this paper, we propose a new framework Locus, an anatomical attention regularization approach that leverages pretrained segmentation foundation models to guide a classifier's attention toward diagnostically meaningful anatomical structures across diverse imaging modalities. Instead of enforcing pixel-wise alignment with the predicted anatomical mask, we introduce a regularization term that adaptively balances network's attention between anatomical (foreground) and background regions, penalizing the classifier when background attention dominates. We validate Locus on eight diverse medical imaging datasets spanning dermoscopy, X-ray, histopathology, and cardiac MRI, showing consistent gains in classification performance alongside improved anatomically grounded attention.",
+      },
+    ],
+  },
   {
     year: 2024,
     publications: [
