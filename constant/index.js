@@ -83,20 +83,12 @@ export const connectItems = [
 
 export const experienceItems = [
   {
-    position: "Python Developer",
+    position: "Senior Developer",
     department: "",
     organization: "filerskeepers",
     organizationSite: "https://filerskeepers.co",
     duration: "Duration: February 2025 - Present",
     organizationLogo: fklogo,
-  },
-  {
-    position: "Software Engineer (Part-time)",
-    department: "Tech Team",
-    organization: "Pioneer Alpha Ltd.",
-    organizationSite: "https://pioneeralpha.com/",
-    duration: "Duration: May 2023 - Present",
-    organizationLogo: pioneerLogo,
   },
   {
     position: "Part-Time Lecturer",
@@ -113,6 +105,14 @@ export const experienceItems = [
     organizationSite: "https://new.seu.edu.bd",
     duration: "Duration: August 2024 - February 2025",
     organizationLogo: seuLogo,
+  },
+  {
+    position: "Software Engineer",
+    department: "Tech Team",
+    organization: "Pioneer Alpha Ltd.",
+    organizationSite: "https://pioneeralpha.com/",
+    duration: "Duration: May 2023 - Dec 2023",
+    organizationLogo: pioneerLogo,
   },
 ];
 
